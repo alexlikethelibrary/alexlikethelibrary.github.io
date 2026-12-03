@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Alex Knox - Portfolio Site</title>
+    <style> 
+     body {
+       background-color: rgb(216, 216, 240);
+       font-family: "Courier New", monospace;
+       }
+
+.navbar {
+  overflow: hidden;
+  background-color: #333;
+}
+
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: rgb(97, 90, 185);
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+    </style>
+  </head>
+  <body>
+
+<!--goes within the body-->
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="projects\projects.html">Projects</a>
+  <!--Dropdown 3-->
+  <div class="dropdown">
+    <button class="dropbtn">Academic Projects 
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="projects\AcademicProjects\quadruped.html">Independant Study: Quadruped</a>
+      <a href="projects\AcademicProjects\wormiMQP.html">Capstone Project: WORMI</a>
+      <a href="projects\AcademicProjects\IQP.html">IQP: Creating a Digital Gallery Guide</a>
+    </div>
+  </div>
+  <!--Dropdown 1-->
+  <div class="dropdown">
+    <button class="dropbtn">Combat Robotics 
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="projects\combatRobotics\cyli.html">Cyli</a>
+      <a href="projects\combatRobotics\bitCyli.html">Bit Cyli</a>
+      <a href="projects\combatRobotics\scalene.html">Scalene</a>
+    </div>
+  </div>
+  <!--Dropdown 2-->
+  <div class="dropdown">
+    <button class="dropbtn">Highlight Courses 
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="2002.html">Sensing and Perception</a>
+      <a href="3001.html">Manipulation</a>
+      <a href="3002.html">Navigation and Path Planning</a>
+      <a href="300x.html">Software Design</a>
+      <a href="4815.html">Industrial Robotics</a>
+    </div>
+  </div> 
+  <!--Dropdown 4
+  <div class="dropdown">
+    <button class="dropbtn">Humanities Projects 
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="projects/humanitiesProjects/holocron.html">Holocron</a>
+      <a href="projects/humanitiesProjects/mechaHeadphones.html">MechaHeadphones</a>
+      <a href="projects/humanitiesProjects/mageStaff.html">Practicuum: Mage Staff</a>  
+    </div>
+  </div>
+  -->
+</div>
+
+  <h1> Alex Knox - Portfolio </h1>
+    <p> This is right from Neocities tutorials! I'll be working on making my own site from scratch! Stay tuned for updates </p>
+    <p> beep boop! </p>
+    <p> hello :>:3 im learning the basics of html </p>
+    <p> while you're here check out my cool robot, <a href="https://wiki.nhrl.io/wiki/index.php?title=Cyli"> Cyli </a> <p>
+    <h2> check out my friends' robot critters </h2>
+    <ul> 
+     <li> :3 </li>
+     <li> red panda </li>
+    </ul>
+    
+    <p> Testing out other pages: </p>
+    <p> <a href="script.html">script tutorial</a>
+    <a href="projects\combatRobotics\cyli.html">Cyli project page</a> </p>
+    
+    <img src="images\cyli_nhrl.png" alt="the helpful critter">
+  </body>
+</html>

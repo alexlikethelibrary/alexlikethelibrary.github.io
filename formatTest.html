@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My First Script</title>
+    <style>
+      body {
+        background: linear-gradient(lightskyblue, rgb(193, 180, 250));
+        min-height: 100vh;
+        font-family: "Courier New", monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Site Format Options</h1>
+       <button onclick="toggleMode()"> Light/Dark Mode </button>
+       <button onclick="makePink1()"> Feeling the whimsy? </button>
+    <p>Everything on this page so far was written by hand. Time to make the page write something itself.</p>
+    <p>Today is <span id="today"></span>.</p>
+    <script>
+
+    var night = false
+    var pink = true
+
+      function toggleMode() {
+        document.body.style.minHeight = '100vh'
+        if (night) {
+            document.body.style.background = 'linear-gradient(lightskyblue, plum)'
+            document.body.style.color = 'black'
+            night = false
+          } else {
+            document.body.style.background = 'linear-gradient(midnightblue, black)'
+            document.body.style.color = 'white'
+            night = true
+          }
+      }
+
+    //function makePink(){}
+      function makePink1(){
+        if(pink && night) {
+          // dark pink mode
+          document.body.style.background = 'darkmagenta'
+          document.body.style.color = 'white'
+          pink = false
+        }
+        if (pink && (night = false)) {
+          // light pink mode
+          document.body.style.background = 'pink'
+          document.body.style.color = 'black'
+          pink = false
+        }
+        else{
+          pink = true
+          toggleMode()
+        }
+      }
+  
+    </script>
+    
+    <p> Return <a href="index.html"> Home </a> </p>
+  </body>
+</html>
